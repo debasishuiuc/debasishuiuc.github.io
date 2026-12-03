@@ -9,20 +9,20 @@ permalink: /teaching/
 
   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
     <p style="margin: 0;">
-      I have taught courses in applied mathematics and fluid mechanics at the University of Strathclyde and previously at the University of Illinois Urbana–Champaign. My teaching has included both undergraduate and postgraduate courses, as well as roles as teaching assistant and course instructor.
+      I have taught courses in applied mathematics and fluid mechanics at the University of Strathclyde and previously at the University of Illinois Urbana–Champaign. My teaching has included both undergraduate and postgraduate courses, as well as roles as teaching assistant and course instructor. I am a Fellow of Advance HE (FHEA) and hold a Postgraduate Certificate in Learning and Teaching in Higher Education from Strathclyde.
     </p>
   </div>
 
   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
     <h2 style="margin-top: 0;">Lecturer, University of Strathclyde</h2>
     <ul style="margin-bottom: 0;">
-      <li>Fall 2025&ndash;present: <a href="https://smstc.ac.uk/modules/asymptotic-and-analytical-methods">Asymptotic and Analytical Methods</a> (SMSTC)</li>
-      <li>2025&ndash;26: Applied Mathematics Methods 1 (MM554, module lead)</li>
-      <li>Spring 2023&ndash;present: Mathematical Introduction to Networks</li>
-      <li>Spring 2021&ndash;present: Complex Variables and Integral Transforms</li>
-      <li>Partial Differential Equations (MM353)</li>
-      <li>Mathematical Methods for Data-Driven Modelling (SMSTC)</li>
-      <li>Continuum Mechanics (SMSTC)</li>
+      <li>2026: Mathematical Methods for Data-Driven Modelling (SMSTC)</li>
+      <li>2026: Partial Differential Equations (MM353)</li>
+      <li>2025: Asymptotic and Analytical Methods (SMSTC)</li>
+      <li>2025: Applied Mathematics Methods 1</li>
+      <li>2024&ndash;2025: Continuum Mechanics</li>
+      <li>2023&ndash;2025: Mathematical Introduction to Networks</li>
+      <li>2021&ndash;2025: Complex Variables and Integral Transforms</li>
     </ul>
     <p>I am a Fellow of Advance HE (FHEA) and hold a Postgraduate Certificate in Learning and Teaching in Higher Education from Strathclyde.</p>
   </div>
