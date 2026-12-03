@@ -21,7 +21,7 @@ title: Home
     </p>
 
     <p>
-      We combine expertise in applied and computational mathematics with backgrounds spanning engineering and physics, allowing us to approach these problems from both theoretical and practical perspectives.
+      Our group brings together researchers trained in mathematics, engineering, and physics. We combine mathematical modelling and numerical simulation to identify the physical mechanisms that govern the flows we study.
     </p>
 
     <p>
