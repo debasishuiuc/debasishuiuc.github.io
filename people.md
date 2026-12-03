@@ -89,9 +89,7 @@ permalink: /people/
         Since 2022</p>
 
         <p>
-          Lauren is a PhD student in the Department of Mathematics and Statistics at the University of
-          Strathclyde. She joined the group in 2022. She holds a first class bachelor's degree in Mathematics from University of Strathclyde. Her doctoral work focuses on numerical methods for evaporating
-          drops on inclined surfaces.
+          Lauren's doctoral work focuses on numerical methods for evaporating drops on inclined surfaces. She holds a first class bachelor's degree in Mathematics from University of Strathclyde.
         </p>
       </div>
 
@@ -111,7 +109,7 @@ permalink: /people/
         University of Strathclyde</p>
 
         <p>
-          Michael holds a first class bachelor’s degree in Mechanical Engineering from the University of Strathclyde. His doctoral research on the electrohydrodynamic interactions of drops included the effects of surfactants. He graduated in October 2026 and joined <a href="https://uk.leonardo.com/en/about/uk-locations/edinburgh">Leonardo in Edinburgh</a> as a systems engineer.
+          Michael's PhD thesis was on the electrohydrodynamic interactions of drops and the effects of surfactants on leaky dielectric drops when subject to electric fields. He holds a first class bachelor’s degree in Mechanical Engineering from the University of Strathclyde. He graduated in October 2026 and joined <a href="https://uk.leonardo.com/en/about/uk-locations/edinburgh">Leonardo in Edinburgh</a> as a systems engineer.
         </p>
       </div>
 
