@@ -14,12 +14,23 @@ permalink: /teaching/
   </div>
 
   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
-    <h2 style="margin-top: 0;">Lecturer, University of Strathclyde</h2>
-    <ul style="margin-bottom: 0;">
-      <li>Fall 2025&ndash;present: Asymptotic and Analytical Methods</li>
-      <li>Spring 2023&ndash;present: Mathematical Introduction to Network Theory</li>
-      <li>Spring 2021&ndash;present: Complex Variables and Integral Transforms</li>
+    <h2 style="margin-top: 0;">University of Strathclyde</h2>
+    <h3>Undergraduate and integrated master’s courses</h3>
+    <ul>
+      <li>Partial Differential Equations</li>
+      <li>Applied Mathematics Methods 1 (MM554)</li>
+      <li>Mathematical Introduction to Networks</li>
+      <li>Complex Variables and Integral Transforms</li>
     </ul>
+
+    <h3 style="margin-top: 18px;">Scottish Mathematical Sciences Training Centre</h3>
+    <ul>
+      <li>Mathematical Methods for Data-Driven Modelling</li>
+      <li><a href="https://smstc.ac.uk/modules/asymptotic-and-analytical-methods">Asymptotic and Analytical Methods</a></li>
+      <li>Continuum Mechanics</li>
+    </ul>
+
+    <p style="margin-bottom: 0;">I am a Fellow of Advance HE (FHEA) and hold a Postgraduate Certificate in Learning and Teaching in Higher Education from Strathclyde.</p>
   </div>
 
   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">

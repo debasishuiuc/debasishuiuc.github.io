@@ -42,17 +42,16 @@ title: Home
 <section class="section-card" style="background: #f3e6d8;">
   <h2>News</h2>
   <ul class="news-list">
-    <li><strong>Sept 2026:</strong> Dr. Das will be attending the <a href="https://www.we-heraeus-stiftung.de/veranstaltungen/nonlinear-dynamics-and-emergence-across-scales-active-chaotic-and-complex-systems/" target="_blank" rel="noopener noreferrer"><strong>Nonlinear Dynamics and Emergence Across Scales: Active, Chaotic, and Complex Systems</strong></a> conference in Roscoff, Brittany.</li>
-    <li><strong>Jun 2026:</strong> Congratulations to Michael on passing his PhD viva with minor corrections. Michael has joined Leonardo, <a href="https://uk.leonardo.com/en/about/uk-locations/edinburgh" target="_blank" rel="noopener noreferrer"><strong>Edinburgh</strong></a>, as a systems engineer.</li>
-<!--
-    LEVERHULME NEWS TEMPLATE / ARCHIVE
-    <li><strong>Mar 2026:</strong> The group received funding from the <a href="https://www.leverhulme.ac.uk/" target="_blank" rel="noopener noreferrer">Leverhulme Trust</a> for a fully-funded <strong>PhD</strong> and <strong>PDRA</strong> position. <strong>Both positions have now been filled.</strong> <a href="{{ '/openings/' | relative_url }}">Click here for project details.</a></li>
--->
+    <li><strong>28 Feb–5 Mar 2027</strong> – Debasish is scheduled to give the contributed talk “Learning Predictive Dynamics of Deformable Objects in Fluids” at <a href="https://wmw-aspen.github.io/">World Modeling for Physics</a> at the Aspen Center for Physics.</li>
+    <li><strong>Nov 2026</strong> – Debasish attended the <a href="https://www.aps.org/events/2026/dfd-annual-meeting-2026">APS Division of Fluid Dynamics Annual Meeting</a> in Orlando and the <a href="https://www.aiche.org/conferences/aiche-annual-meeting/2026">AIChE Annual Meeting</a> in Minneapolis.</li>
+    <li><strong>Oct 2026</strong> – Congratulations to Michael McDougall on graduating with his PhD. His <a href="https://doi.org/10.1103/lrkw-739x">paper on electrohydrodynamic interactions between drops</a> was published in <em>Physical Review Fluids</em> and selected as an Editors’ Suggestion.</li>
+    <li><strong>Oct 2026</strong> – The Leverhulme-funded <a href="{{ '/research/' | relative_url }}#active-self-propelled-helices">Active Self-Propelled Helices</a> project began. <a href="{{ '/people/' | relative_url }}">Prabakaran Rajamanickam and Harmandeep Singh Sidhu</a> joined the group as a postdoctoral research associate and a PhD student, respectively.</li>
+    <li><strong>Sept 2026</strong> – Debasish attended the <a href="https://indico.we-heraeus-stiftung.de/event/49/">Nonlinear Dynamics and Emergence Across Scales: Active, Chaotic, and Complex Systems</a> conference in Roscoff, France.</li>
     <li><strong>Jan 2026:</strong> Debasish gave a research talk in the Department of Chemical Engineering at Stanford.</li>
-    <li><strong>Oct 2025:</strong> Debasish will be teaching a new course on Asymptotic Methods for the Scottish Mathematical Sciences Training Centre (SMSTC). Interested students enrolled at Scottish universities should register via the <a href="https://smstc.ac.uk/" target="_blank" rel="noopener noreferrer">SMSTC website</a>.</li>
-    <li><strong>Jul 2025:</strong> Debasish gave an invited talk at the 9th International Conference on Micro- and Nano Flows (MNF 2025), held in Edinburgh.</li>
+    <li><strong>Oct 2025</strong> – Debasish began teaching <a href="https://smstc.ac.uk/modules/asymptotic-and-analytical-methods">Asymptotic and Analytical Methods</a> through the Scottish Mathematical Sciences Training Centre.</li>
+    <li><strong>Sept 2025</strong> – Debasish gave an invited talk at the <a href="https://www.mnf2025.eng.ed.ac.uk/home/">9th International Conference on Micro and Nano Flows</a> in Edinburgh.</li>
     <li><strong>Jul 2025:</strong> The work on cilia was highlighted in <a href="https://www.strath.ac.uk/whystrathclyde/news/2025/lungcilia/" target="_blank" rel="noopener noreferrer">Strathclyde News</a> and received press coverage in the national Indian newspaper <em>The Statesman</em>.</li>
-    <li><strong>Jul 2025:</strong> New collaborative work with the Cicuta Lab, Cambridge, on cilia dynamics has been accepted for publication in PNAS.</li>
+    <li><strong>Jul 2025</strong> – Collaborative work with the Cicuta Lab at Cambridge on cilia dynamics was <a href="https://doi.org/10.1073/pnas.2419032122">published in PNAS</a>.</li>
   </ul>
 </section>
 

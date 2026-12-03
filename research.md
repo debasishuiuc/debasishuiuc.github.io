@@ -10,6 +10,14 @@ permalink: /research/
   <p>
     Our research brings together theoretical modelling and computational mathematics to study problems arising in complex fluids, biological systems, soft matter, and related areas of applied science. Our work sits at the interface of fluid mechanics and soft matter physics. Motivated by experiments and physical observations, we aim to uncover the mechanisms that govern motion, transport, and interactions across scales.
   </p>
+  <p>
+    We combine asymptotic analysis and boundary-integral simulations with reduced-order and data-driven modelling. Current directions include learning the dynamics of deformable objects in fluids and developing numerical methods for flows with odd viscosity.
+  </p>
+
+  <h2 id="active-self-propelled-helices">Active Self-Propelled Helices</h2>
+  <p>
+    A <a href="https://pureportal.strath.ac.uk/en/projects/active-self-propelled-helices/">£403,532 Leverhulme Trust Research Project Grant</a> supports this project from October 2026 to September 2029. We study how Quincke rotation propels helical particles in an electric field and how electric and hydrodynamic interactions affect their collective motion in suspensions. The project combines asymptotic theory and numerical simulation.
+  </p>
 
   <h2>Complex Fluids and Electrohydrodynamics</h2>
   <p>
