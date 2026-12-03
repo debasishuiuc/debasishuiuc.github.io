@@ -1,6 +1,24 @@
 title: Debasish Das
-description: Personal academic website
-url: "https://debasishuiuc.github.io"
+description: "Debasish Das – Lecturer in Applied Mathematics at the University of Strathclyde. Research in microscale fluid dynamics, active matter, electrohydrodynamics, and biological flows."
+url: "https://debasishdas.science"
 baseurl: ""
 markdown: kramdown
-theme: minima
+lang: en_GB
+
+author: Debasish Das
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Image used when a page is shared on LinkedIn, X, etc.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /videos/posters/2024_PRR.jpg
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

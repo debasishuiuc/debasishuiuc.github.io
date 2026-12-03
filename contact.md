@@ -7,7 +7,7 @@ permalink: /contact/
 <div class="content-page">
   <h1 class="page-heading">Contact</h1>
 
-  <div style="max-width: 980px; margin: 0 auto; background: #f3e6d8; border-radius: 16px; padding: 28px;">
+  <div style="max-width: 980px; margin: 0 auto; background: var(--card-bg); border-radius: 16px; padding: 28px;">
     <div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: center;">
       <div style="flex: 1 1 360px; min-width: 280px;">
         <p style="margin-top: 0;">

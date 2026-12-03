@@ -7,7 +7,7 @@ permalink: /people/
 <div class="content-page">
   <h1 class="page-heading">People</h1>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
       <div style="flex: 1 1 520px; min-width: 260px;">
         <h2 style="margin-top: 0;">Debasish Das</h2>
@@ -33,7 +33,7 @@ permalink: /people/
     </div>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
       <div style="flex: 1 1 520px; min-width: 260px;">
         <h2 style="margin-top: 0;">Prabakaran Rajamanickam</h2>
@@ -57,7 +57,7 @@ permalink: /people/
   </div>
   
   
-   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+   <div class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
       <div style="flex: 1 1 520px; min-width: 260px;">
         <h2 style="margin-top: 0;">Harmandeep Singh Sidhu</h2>
@@ -80,7 +80,7 @@ permalink: /people/
     </div>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
       <div style="flex: 1 1 520px; min-width: 260px;">
         <h2 style="margin-top: 0;">Lauren Schofield</h2>
@@ -101,7 +101,7 @@ permalink: /people/
   </div>
 
   <h2>Alumni</h2>
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px;">
+  <div class="card">
     <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
       <div style="flex: 1 1 520px; min-width: 260px;">
         <h3>Michael McDougall</h3>

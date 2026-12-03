@@ -9,6 +9,7 @@
   --shadow: 0 10px 30px rgba(20, 25, 40, 0.08);
   --radius: 18px;
   --max-width: 1120px;
+  --card-bg: #f3e6d8;
 }
 
 * {
@@ -349,6 +350,18 @@ li {
   padding: 0;
   border-radius: 16px;
   background: transparent;
+}
+
+/* Beige content cards (People, Teaching, Openings) */
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.card:last-child {
+  margin-bottom: 0;
 }
 
 /* Footer */

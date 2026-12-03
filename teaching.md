@@ -7,13 +7,13 @@ permalink: /teaching/
 <div class="content-page">
   <h1 class="page-heading">Teaching</h1>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <p style="margin: 0;">
       I have taught courses in applied mathematics and fluid mechanics at the University of Strathclyde and previously at the University of Illinois Urbana–Champaign. My teaching has included both undergraduate and postgraduate courses, as well as roles as teaching assistant and course instructor. I am a Fellow of Advance HE (FHEA) and hold a Postgraduate Certificate in Learning and Teaching in Higher Education from Strathclyde.
     </p>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <h2 style="margin-top: 0;">Lecturer, University of Strathclyde</h2>
     <ul style="margin-bottom: 0;">
       <li>2026: Mathematical Methods for Data-Driven Modelling (SMSTC)</li>
@@ -27,7 +27,7 @@ permalink: /teaching/
     <p>I am a Fellow of Advance HE (FHEA) and hold a Postgraduate Certificate in Learning and Teaching in Higher Education from Strathclyde.</p>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <h2 style="margin-top: 0;">Teaching Assistant/Instructor, University of Illinois Urbana–Champaign</h2>
     <ul>
       <li>Fall 2013: Introductory Fluid Mechanics (TAM 335)</li>
