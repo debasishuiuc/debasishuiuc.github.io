@@ -42,7 +42,6 @@ title: Home
 <section class="section-card" style="background: #f3e6d8;">
   <h2>News</h2>
   <ul class="news-list">
-    <li><strong>28 Feb–5 Mar 2027</strong> – Debasish is scheduled to give the contributed talk “Learning Predictive Dynamics of Deformable Objects in Fluids” at <a href="https://wmw-aspen.github.io/">World Modeling for Physics</a> at the Aspen Center for Physics.</li>
     <li><strong>Nov 2026</strong> – Debasish attended the <a href="https://www.aps.org/events/2026/dfd-annual-meeting-2026">APS Division of Fluid Dynamics Annual Meeting</a> in Orlando and the <a href="https://www.aiche.org/conferences/aiche-annual-meeting/2026">AIChE Annual Meeting</a> in Minneapolis.</li>
     <li><strong>Oct 2026</strong> – Congratulations to Michael McDougall on graduating with his PhD. His <a href="https://doi.org/10.1103/lrkw-739x">paper on electrohydrodynamic interactions between drops</a> was published in <em>Physical Review Fluids</em> and selected as an Editors’ Suggestion.</li>
     <li><strong>Oct 2026</strong> – The Leverhulme-funded <a href="{{ '/research/' | relative_url }}#active-self-propelled-helices">Active Self-Propelled Helices</a> project began. <a href="{{ '/people/' | relative_url }}">Prabakaran Rajamanickam and Harmandeep Singh Sidhu</a> joined the group as a postdoctoral research associate and a PhD student, respectively.</li>
