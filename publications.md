@@ -7,27 +7,43 @@ permalink: /publications/
 <div class="content-page">
   <h1 class="page-heading">Publications</h1>
 
-  <h2>Submitted</h2>
+  <h2>Preprints</h2>
   <ol class="pub-list">
     <li>
-      <div class="pub-title"><strong>Nonlinear electrohydrodynamics of a surfactant-laden leaky dielectric drop</strong></div>
+      <div class="pub-title"><strong>Electrohydrodynamic interactions of two Quincke rotors: asymptotic theory and boundary element simulations</strong></div>
       <div class="pub-details">
-        M. A. McDougall, S. K. Wilson, and D. Das.
-        <a href="https://arxiv.org/abs/2602.02971" target="_blank" rel="noopener noreferrer">arXiv:2602.02971</a>
+        D. Das, 2026.
+        <a href="https://arxiv.org/abs/2611.08807" target="_blank" rel="noopener noreferrer">arXiv:2611.08807</a>
       </div>
     </li>
 
     <li>
-      <div class="pub-title"><strong>Nonlinear three-dimensional electrohydrodynamic interactions of viscous dielectric drops</strong></div>
+      <div class="pub-title"><strong>Immobilisation and remobilisation of surfactant-covered drop interfaces in electric fields: Simulations</strong></div>
       <div class="pub-details">
-        M. A. McDougall, S. K. Wilson, and D. Das.
-        <a href="https://arxiv.org/abs/2505.10986" target="_blank" rel="noopener noreferrer">arXiv:2505.10986</a>
+        D. Das, 2026.
+        <a href="https://arxiv.org/abs/2611.08750" target="_blank" rel="noopener noreferrer">arXiv:2611.08750</a>
+      </div>
+    </li>
+
+    <li>
+      <div class="pub-title"><strong>Nonlinear electrohydrodynamics of a surfactant-laden leaky dielectric drop</strong></div>
+      <div class="pub-details">
+        M. A. McDougall, S. K. Wilson, and D. Das, 2026.
+        <a href="https://arxiv.org/abs/2602.02971" target="_blank" rel="noopener noreferrer">arXiv:2602.02971</a>
       </div>
     </li>
   </ol>
 
   <h2>Published</h2>
-  <ol class="pub-list" reversed start="18">
+  <ol class="pub-list" reversed>
+    <li>
+      <div class="pub-title"><strong>Nonlinear three-dimensional electrohydrodynamic interactions of viscous leaky dielectric drops</strong></div>
+      <div class="pub-details">
+        M. A. McDougall, S. K. Wilson, and D. Das,
+        <a href="https://doi.org/10.1103/lrkw-739x">Phys. Rev. Fluids, <strong>11</strong>, 103702, 2026.</a>
+      </div>
+    </li>
+
     <li>
       <div class="pub-title"><strong>Rolling at right angles: magnetic anisotropy enables dual-anisotropic active matter</strong></div>
       <div class="pub-details">
@@ -80,7 +96,7 @@ permalink: /publications/
     <li>
       <div class="pub-title"><strong>Cilia density and flow velocity affect alignment of motile cilia from brain cells</strong></div>
       <div class="pub-details">
-        N. Pellicciotta, D. Das, J. Kotar, M. Faucourt, N. Spassky, E. Lauga, and P. Cicuta, J. Exp. Biol., <strong>223</strong>, 24, 2020.
+        N. Pellicciotta, D. Das, J. Kotar, M. Faucourt, N. Spassky, E. Lauga, and P. Cicuta, J. Exp. Biol., <strong>223</strong>, jeb229310, 2020.
       </div>
     </li>
 
