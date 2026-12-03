@@ -42,7 +42,7 @@ permalink: /people/
         Since October 2026</p>
 
         <p>
-          Prabakaran (Praba) studies suspensions of helical particles in electric fields as part of the Leverhulme-funded Active Self-Propelled Helices project. Praba holds a PhD from UC San Diego in Mechanical and Aerospace Engineering.
+          Prabakaran (Praba) studies suspensions of helical particles in electric fields as part of the Leverhulme-funded Active Self-Propelled Helices project. Praba holds a PhD from UC San Diego in Mechanical Engineering.
         </p>
       </div>
 
