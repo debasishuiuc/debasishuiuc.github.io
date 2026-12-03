@@ -3,7 +3,7 @@ layout: default
 title: Home
 ---
 
-<section class="hero" style="display: block; background: #f3e6d8;">
+<section class="hero" style="display: block; background: var(--card-bg);">
   <div style="max-width: 100%;">
     <div style="text-align: center;">
       <h1>Complex Fluids and Biological Systems at the Microscale</h1>
@@ -39,17 +39,17 @@ title: Home
   </div>
 </section>
 
-<section class="section-card" style="background: #f3e6d8;">
+<section class="section-card" style="background: var(--card-bg);">
   <h2>News</h2>
   <ul class="news-list">
     <li><strong>Nov 2026</strong> – Debasish attended the <a href="https://www.aps.org/events/2026/dfd-annual-meeting-2026">APS Division of Fluid Dynamics Annual Meeting</a> in Orlando and the <a href="https://www.aiche.org/conferences/aiche-annual-meeting/2026">AIChE Annual Meeting</a> in Minneapolis.</li>
     <li><strong>Oct 2026</strong> – Congratulations to Michael McDougall on graduating with his PhD. His <a href="https://doi.org/10.1103/lrkw-739x">paper on electrohydrodynamic interactions between drops</a> was published in <em>Physical Review Fluids</em> and selected as an Editors’ Suggestion.</li>
-    <li><strong>Oct 2026</strong> – The Leverhulme-funded <a href="{{ '/research/' | relative_url }}#active-self-propelled-helices">Active Self-Propelled Helices</a> project began. <a href="{{ '/people/' | relative_url }}">Prabakaran Rajamanickam and Harmandeep Singh Sidhu</a> joined the group as a postdoctoral research associate and a PhD student, respectively.</li>
+    <li><strong>Oct 2026</strong> – The Leverhulme-funded <em>Active Self-Propelled Helices</em> project began. <a href="{{ '/people/' | relative_url }}">Prabakaran Rajamanickam and Harmandeep Singh Sidhu</a> joined the group as a postdoctoral research associate and a PhD student, respectively.</li>
     <li><strong>Sept 2026:</strong> Debasish attended the <a href="https://www.we-heraeus-stiftung.de/veranstaltungen/nonlinear-dynamics-and-emergence-across-scales-active-chaotic-and-complex-systems/" target="_blank" rel="noopener noreferrer"><strong>Nonlinear Dynamics and Emergence Across Scales: Active, Chaotic, and Complex Systems</strong></a> conference in Roscoff, Brittany.</li>
-<!--
+{% comment %}
     LEVERHULME NEWS TEMPLATE / ARCHIVE
     <li><strong>Mar 2026:</strong> The group received funding from the <a href="https://www.leverhulme.ac.uk/" target="_blank" rel="noopener noreferrer">Leverhulme Trust</a> for a fully-funded <strong>PhD</strong> and <strong>PDRA</strong> position. <strong>Both positions have now been filled.</strong> <a href="{{ '/openings/' | relative_url }}">Click here for project details.</a></li>
--->
+{% endcomment %}
     <li><strong>Jan 2026:</strong> Debasish gave a research talk in the Department of Chemical Engineering at Stanford.</li>
     <li><strong>Oct 2025</strong> – Debasish began teaching <a href="https://smstc.ac.uk/modules/asymptotic-and-analytical-methods">Asymptotic and Analytical Methods</a> through the Scottish Mathematical Sciences Training Centre (SMSTC). Interested students at Scottish universities can register via the <a href="https://smstc.ac.uk/" target="_blank" rel="noopener noreferrer">SMSTC website</a>.</li>
     <li><strong>Sept 2025</strong> – Debasish gave an invited talk at the <a href="https://www.mnf2025.eng.ed.ac.uk/home/">9th International Conference on Micro and Nano Flows</a> in Edinburgh.</li>
@@ -58,10 +58,10 @@ title: Home
   </ul>
 </section>
 
-<section class="section-card" style="background: #f3e6d8;">
+<section class="section-card" style="background: var(--card-bg);">
   <div class="video-rotator">
     <div style="height: 430px; display: flex; align-items: center; justify-content: center; border-radius: 12px; overflow: hidden;">
-      <video id="rotating-video" controls autoplay muted playsinline preload="metadata"
+      <video id="rotating-video" controls autoplay muted playsinline preload="metadata" poster="{{ '/videos/posters/2025_PNAS_1.jpg' | relative_url }}"
              style="width: 100%; height: 100%; object-fit: contain;">
         <source src="{{ '/videos/2025_PNAS_1.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
@@ -127,6 +127,7 @@ document.addEventListener("DOMContentLoaded", function () {
   let current = Math.floor(Math.random() * playlist.length);
 
   function loadVideo(index) {
+    video.poster = playlist[index].src.replace("/videos/", "/videos/posters/").replace(".mp4", ".jpg");
     video.src = playlist[index].src;
     caption.textContent = playlist[index].caption;
     video.load();

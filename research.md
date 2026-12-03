@@ -33,7 +33,7 @@ permalink: /research/
       </p>
     </div>
     <div class="video-box">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2023_JFM_1.jpg' | relative_url }}">
         <source src="{{ '/videos/2023_JFM_1.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -54,7 +54,7 @@ permalink: /research/
 
     <div class="video-pair-row">
       <div class="video-box">
-        <video controls preload="metadata">
+        <video controls preload="metadata" poster="{{ '/videos/posters/2017_JFM_3_web.jpg' | relative_url }}">
           <source src="{{ '/videos/2017_JFM_3_web.mp4' | relative_url }}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
@@ -62,7 +62,7 @@ permalink: /research/
       </div>
 
       <div class="video-box">
-        <video controls preload="metadata">
+        <video controls preload="metadata" poster="{{ '/videos/posters/2017_JFM_4_web.jpg' | relative_url }}">
           <source src="{{ '/videos/2017_JFM_4_web.mp4' | relative_url }}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
@@ -84,7 +84,7 @@ permalink: /research/
 
     <div class="video-pair-row">
       <div class="video-box">
-        <video controls preload="metadata">
+        <video controls preload="metadata" poster="{{ '/videos/posters/2019_PRL_1_web.jpg' | relative_url }}">
           <source src="{{ '/videos/2019_PRL_1_web.mp4' | relative_url }}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
@@ -92,7 +92,7 @@ permalink: /research/
       </div>
 
       <div class="video-box">
-        <video controls preload="metadata">
+        <video controls preload="metadata" poster="{{ '/videos/posters/2019_PRL_2_web.jpg' | relative_url }}">
           <source src="{{ '/videos/2019_PRL_2_web.mp4' | relative_url }}" type="video/mp4">
           Your browser does not support the video tag.
         </video>
@@ -120,7 +120,7 @@ permalink: /research/
       </p>
     </div>
     <div class="video-box">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2025_PNAS_1.jpg' | relative_url }}">
         <source src="{{ '/videos/2025_PNAS_1.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -144,7 +144,7 @@ permalink: /research/
       </p>
     </div>
     <div class="video-box">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2024_PRR.jpg' | relative_url }}">
         <source src="{{ '/videos/2024_PRR.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -154,7 +154,7 @@ permalink: /research/
 
   <div class="video-gallery-row">
     <div class="video-gallery-item">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2024_PRR_2_web.jpg' | relative_url }}">
         <source src="{{ '/videos/2024_PRR_2_web.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -162,7 +162,7 @@ permalink: /research/
     </div>
 
     <div class="video-gallery-item">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2024_PRR_3_web.jpg' | relative_url }}">
         <source src="{{ '/videos/2024_PRR_3_web.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -170,7 +170,7 @@ permalink: /research/
     </div>
 
     <div class="video-gallery-item">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2024_PRR_5_web.jpg' | relative_url }}">
         <source src="{{ '/videos/2024_PRR_5_web.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -178,7 +178,7 @@ permalink: /research/
     </div>
 
     <div class="video-gallery-item">
-      <video controls preload="metadata">
+      <video controls preload="metadata" poster="{{ '/videos/posters/2024_PRR_4_web.jpg' | relative_url }}">
         <source src="{{ '/videos/2024_PRR_4_web.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support the video tag.
       </video>

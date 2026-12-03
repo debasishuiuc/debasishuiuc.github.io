@@ -7,11 +7,11 @@ permalink: /openings/
 <div class="content-page">
   <h1 class="page-heading">PhD Opportunities</h1>
 
-<!--
+{% comment %}
   LEVERHULME-FUNDED PHD/PDRA TEMPLATE
   Retained for possible reuse in future recruitment rounds.
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <p style="margin-top: 0;"><strong>The PhD and PDRA positions have now been filled.</strong></p>
 
     <p>
@@ -28,7 +28,7 @@ permalink: /openings/
     </p>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <h2 style="margin-top: 0;">PhD position</h2>
 
     <p>The PhD project is suitable for candidates with a strong Bachelor's degree in mathematics, engineering, physics, or a closely related area. A demonstrated interest in mathematical modelling, asymptotic methods, partial differential equations, and numerical computation would be particularly valuable. The student will work on analytical and computational approaches to model propulsion and interactions of helical particles in viscous flows. There will be opportunities for the student to attend workshops and present their work at international conferences.</p>
@@ -67,7 +67,7 @@ permalink: /openings/
     <p>Interested candidates are encouraged to get in touch for further information about the project.</p>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <h2 style="margin-top: 0;">PDRA position</h2>
 
     <p>The PDRA position is intended for candidates with a good honours degree and PhD (or equivalent professional experience) in an appropriate discipline such as Mathematics, Engineering, Physics, or a closely related area. The PDRA will contribute to the development of theoretical and computational models for electrically driven helical microswimmers and related active matter systems. The successful candidate will join an active and supportive research environment and contribute to internationally relevant work in mathematical modelling and applied physics. There will be opportunities for the PDRA to present their work at international conferences.</p>
@@ -99,9 +99,9 @@ permalink: /openings/
     <p style="margin-bottom: 0;"><strong>Formal interviews for the PDRA post will be held around mid June 2026.</strong></p>
     <p>Interested candidates are encouraged to get in touch for further information about the project.</p>
   </div>
--->
+{% endcomment %}
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <h2 style="margin-top: 0;">Ongoing PhD opportunities via JARSS</h2>
 
     <p>
@@ -117,7 +117,7 @@ permalink: /openings/
     </p>
   </div>
 
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+  <div class="card">
     <p style="margin-bottom: 0;">
       <strong>Debasish Das</strong><br>
       Department of Mathematics and Statistics<br>
