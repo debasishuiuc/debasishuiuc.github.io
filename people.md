@@ -55,6 +55,30 @@ permalink: /people/
       {% endif %}
     </div>
   </div>
+  
+  
+   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
+      <div style="flex: 1 1 520px; min-width: 260px;">
+        <h2 style="margin-top: 0;">Harmandeep Singh Sidhu</h2>
+        <p><strong>PhD Student</strong><br>
+        University of Strathclyde<br>
+        Since October 2026</p>
+
+        <p>
+          Harmandeep develops slender-body theories for the electrohydrodynamics of particles as part of the Leverhulme-funded Active Self-Propelled Helices project.
+        </p>
+      </div>
+
+      {% assign harmandeep_photo = site.static_files | where: 'path', '/images/harmandeep.jpeg' | first %}
+      {% if harmandeep_photo %}
+      <div style="flex: 0 0 200px; text-align: right;">
+        <img src="{{ harmandeep_photo.path | relative_url }}" alt="Portrait of Harmandeep Singh Sidhu"
+             style="width: 200px; max-width: 100%; border-radius: 16px; display: block; margin-left: auto;">
+      </div>
+      {% endif %}
+    </div>
+  </div>
 
   <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
     <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
@@ -75,29 +99,6 @@ permalink: /people/
         <img src="{{ '/images/lauren.jpg' | relative_url }}" alt="Photo of Lauren Schofield"
              style="width: 200px; max-width: 100%; border-radius: 16px; display: block; margin-left: auto;">
       </div>
-    </div>
-  </div>
-
-  <div style="background: #f3e6d8; border-radius: 16px; padding: 24px; margin-bottom: 28px;">
-    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
-      <div style="flex: 1 1 520px; min-width: 260px;">
-        <h2 style="margin-top: 0;">Harmandeep Singh Sidhu</h2>
-        <p><strong>PhD Student</strong><br>
-        University of Strathclyde<br>
-        Since October 2026</p>
-
-        <p>
-          Harmandeep develops slender-body theories for the electrohydrodynamics of particles as part of the Leverhulme-funded Active Self-Propelled Helices project.
-        </p>
-      </div>
-
-      {% assign harmandeep_photo = site.static_files | where: 'path', '/images/harmandeep.jpeg' | first %}
-      {% if harmandeep_photo %}
-      <div style="flex: 0 0 200px; text-align: right;">
-        <img src="{{ harmandeep_photo.path | relative_url }}" alt="Portrait of Harmandeep Singh Sidhu"
-             style="width: 200px; max-width: 100%; border-radius: 16px; display: block; margin-left: auto;">
-      </div>
-      {% endif %}
     </div>
   </div>
 

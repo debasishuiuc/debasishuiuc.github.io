@@ -14,11 +14,6 @@ permalink: /research/
     We combine asymptotic analysis and boundary-integral simulations with reduced-order and data-driven modelling. Current directions include learning the dynamics of deformable objects in fluids and developing numerical methods for flows with odd viscosity.
   </p>
 
-  <h2 id="active-self-propelled-helices">Active Self-Propelled Helices</h2>
-  <p>
-    A <a href="https://pureportal.strath.ac.uk/en/projects/active-self-propelled-helices/">£403,532 Leverhulme Trust Research Project Grant</a> supports this project from October 2026 to September 2029. We study how Quincke rotation propels helical particles in an electric field and how electric and hydrodynamic interactions affect their collective motion in suspensions. The project combines asymptotic theory and numerical simulation.
-  </p>
-
   <h2>Complex Fluids and Electrohydrodynamics</h2>
   <p>
     Complex fluids are materials whose behaviour reflects an interplay between microstructure and flow, rather than a single constant viscosity. Examples include emulsions, suspensions, and biological media, where interfaces, particles, or internal structure influence macroscopic dynamics. A central goal is to understand how microscale physics feeds back into continuum-scale motion and transport.
